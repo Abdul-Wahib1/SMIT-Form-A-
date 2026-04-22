@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Saylani Form</title>
+</head>
+<body>
+
+    <center>
+        <!-- <h2>Saylani Online Academy</h2> -->
+        <img width="310px" src="https://saylaniwelfareuk.com/saylani_full_logo.png"  alt="">
+
+        <form action="/submit.html">
+
+            <fieldset style="width: 480px; background-color: rgb(184, 180, 176);">
+                        <h3>Student Registration Form</h3>
+
+            <table border="0" cellpadding="5">
+                <tr>
+                    <td>Name:</td>
+                    <td><input type="text" placeholder="Name" required></td>
+                </tr>
+
+                <tr>
+                    <td>Father Name:</td>
+                    <td><input type="text" placeholder="Father Name" required></td>
+                </tr>
+
+                <tr>
+                    <td>Password:</td>
+                    <td><input type="password" placeholder="********" required></td>
+                </tr>
+
+                <tr>
+                    <td>Address:</td>
+                    <td><textarea rows="4" cols="25" placeholder="Address" required></textarea></td>
+                </tr>
+
+                <tr>
+                    <td>Gender:</td>
+                    <td>
+                        <input type="radio"  id="Male" name="gender"> <label for="Male">Male</label>
+                        <input type="radio" id="Female" name="gender"> <label for="Female">Female</label>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Language:</td>
+                    <td>
+                        <input  id="Urdu" type="checkbox"> <label for="Urdu">Urdu</label>
+                        <input id="English" type="checkbox"> <label for="English">English</label>
+                        <input id="Arabic" type="checkbox"> <label for="Arabic">Arabic</label> 
+                        <input id="Chinese" type="checkbox"> <label for="Chinese">Chinese</label> 
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>DOB:</td>
+                    <td><input type="date" required></td>
+                </tr>
+
+                <tr>
+                    <td>Email Id:</td>
+                    <td><input type="email" placeholder="Email Id" required></td>
+                </tr>
+
+                <tr>
+                    <td>Mobile Number:</td>
+                    <td><input type="text" placeholder="Mobile Number" required></td>
+                </tr>
+
+                <tr>
+                    <td>City:</td>
+                    <td>
+                        <select  required>
+                            <option>Select Your Country</option>
+                            <option>Pakistan</option>
+                            <option>India</option>
+                            <option>UAE</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Hobbies:</td>
+                    <td>
+                        <select multiple size="4">
+                            <option>Cricket</option>
+                            <option>Football</option>
+                            <option>Hockey</option>
+                            <option>Tennis</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Picture:</td>
+                    <td><input type="file"></td>
+                </tr>
+
+                <tr>
+                    <td></td>
+                    <td><input type="submit" value="Submit Form"></td>
+                </tr>
+
+            </table>
+            </fieldset>
+        </form>
+    </center>
+
+</body>
+</html>
